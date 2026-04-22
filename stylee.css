@@ -1,0 +1,18 @@
+.footer-bottom{
+    text-align: center;
+    margin: 20px;
+    border-top: 1px solid;
+    padding-top: 10px;
+    font-size: 15;
+}
+.content{
+    height: 40vw;
+    text-align: center;
+}
+.abt-img img{
+    height: 50vh;
+    width: 30vw;
+}
+.navbar{
+    background-color: rgba(238, 221, 91, 0.873);
+}
